@@ -10,6 +10,21 @@
   <a href="./README.md">🇷🇺 Русский</a> · <a href="./README.en.md">🇬🇧 English</a> · <b>🇨🇳 中文</b> · <a href="./README.fa.md">🇮🇷 فارسی</a>
 </p>
 
+# ⚠️ 注意
+> **文件结构即将调整（两周后 — 预计 2026 年 12 月 14 日）**
+>
+> 为了提升使用体验并保持订阅链接的长期稳定，`githubmirror/` 和 `qr-codes/` 目录下的文件命名规则将进行更改。专用及分地区订阅将不再使用数字编号（`30.txt`、`31.txt`、`32.txt`），以避免今后新增源时导致链接编号顺延变化。
+>
+> **具体变更内容：**
+> * `30.txt` → `ru-whitelist.txt` *（俄罗斯白名单绕过：SNI + CIDR）*
+> * `31.txt` → `cn-bypass.txt` *（中国大陆专用节点：仅保留 Reality、Trojan、Hysteria2、TUIC、SS-2022）*
+> * `32.txt` → `ir-bypass.txt` *（伊朗专用节点：剔除默认 Cloudflare 域名，侧重 Hysteria2/Reality）*
+> * **新增文件：** `ru-bypass.txt` *（俄罗斯通用抗 DPI 节点合集）*
+> * **新增文件：** `universal.txt` *（适用于欧洲及无封锁地区的通用可用节点合集）*
+> * 原始订阅源 `1.txt`–`N.txt` 仍保留数字编号（届时将移除 `25.txt` 并接入新的源仓库）。
+>
+> **致爬虫维护者与自动更新订阅用户：** 请在未来两周内做好准备，及时更新脚本和客户端中的订阅链接。
+
 > 📌 本文是[俄语 README](./README.md)（canonical 源文件）的翻译。订阅链接与原文完全一致且始终最新；本译文中的客户端下载链接可能已过时——最新版本请参阅俄语 README。
 
 # 📖 项目简介
