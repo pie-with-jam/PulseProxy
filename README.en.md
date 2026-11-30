@@ -10,6 +10,21 @@
   <a href="./README.md">🇷🇺 Русский</a> · <b>🇬🇧 English</b> · <a href="./README.zh.md">🇨🇳 中文</a> · <a href="./README.fa.md">🇮🇷 فارسی</a>
 </p>
 
+# ⚠️ WARNING
+> **Upcoming File Structure Reorganization (in 2 weeks — tentatively December 14, 2026)**
+>
+> For better usability and link stability, the file naming scheme in `githubmirror/` and `qr-codes/` will be updated. Special and regional subscriptions will no longer be tied to numeric IDs (`30.txt`, `31.txt`, `32.txt`), so adding new sources will no longer shift existing URLs.
+>
+> **What will change:**
+> * `30.txt` → `ru-whitelist.txt` *(Russia whitelist bypass: SNI + CIDR)*
+> * `31.txt` → `cn-bypass.txt` *(China selection: Reality, Trojan, Hysteria2, TUIC, SS-2022)*
+> * `32.txt` → `ir-bypass.txt` *(Iran selection: clean of default Cloudflare domains, focus on Hysteria2/Reality)*
+> * **New file:** `ru-bypass.txt` *(general anti-DPI / TSPU selection for Russia)*
+> * **New file:** `universal.txt` *(universal verified config pack for Europe and neutral regions)*
+> * Source dumps `1.txt`–`N.txt` will remain numbered (reflecting the removal of `25.txt` and addition of new repositories).
+>
+> **For parser maintainers and auto-updating subscriptions:** please prepare to update the links in your scripts and clients within the next two weeks.
+
 > 📌 This is a translation of the canonical [Russian README](./README.md). Subscription links are identical and always up to date; client download links in this translation may be outdated — check the Russian README for the latest releases.
 
 # 📖 About the Project
