@@ -1,8 +1,8 @@
 {
 "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt": "W/\"c892653cdb5897e9b3e628d185b1b866cdbf108fde40c1fe0bea708049dab8e4\"",
 "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt": "W/\"76b330c5112a10435512e9f2182b8fd0b28af2997343c61c1a95c58c6b54aaa2\"",
-"https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vless.txt": "W/\"e271c9e6ab755421994e5d4412bcc93840125b3a8e97ce4ccdb92ff4fa98c4a3\"",
-"https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub": "W/\"4c48a877cfb9e8ce05f2c6a2054663834c5d7421b702e187db30a7507ecc3e47\"",
+"https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vless.txt": "W/\"4bd717544e3b464cb334635b8b4e3786dd18e2c81c02f3472f252c420d26ae98\"",
+"https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub": "W/\"8bde77e29b51de26986af0dfe99ba652a77353a2d0cd1b37e5e654b4abea6f2a\"",
 "https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt": "W/\"77c02d14008e614670d93dd90030a2c0f269a9f272a1b12f15cb1747a2a737f2\"",
 "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt": "W/\"67f5c935995052a102bd33af207420c2f7f8d77b71c5157ebca9998adfaad84a\"",
 "https://raw.githubusercontent.com/miladtahanian/Config-Collector/refs/heads/main/mixed_iran.txt": "W/\"02fc81cb8f4150f0922a87e0505c3ba628fbd522da0dc9f117d8f669a5f2e1a7\"",
@@ -16,7 +16,7 @@
 "https://github.com/igareck/vpn-configs-for-russia/raw/refs/heads/main/BLACK_VLESS_RUS.txt": "W/\"7c2035510c14324f518fc9e712b9c1324a9b8ff16d501904265d9321ed493be3\"",
 "https://raw.githubusercontent.com/flaafix/AetrisVPN-black-list/refs/heads/main/configs.txt": "W/\"99d688d3fd4e1328655c34234d240813899b279be5577b163c247ddcf3b018fa\"",
 "https://raw.githubusercontent.com/slxkware/Vless-list/refs/heads/main/Black%20Vless.txt": "W/\"82f207ed147de37edb53bac8b1fad56ca0b937c1d75ed9e9eac575c39887773b\"",
-"https://github.com/cbusifabcap/daily_free_vpn/raw/refs/heads/main/Z.txt": "W/\"6203921201e68fa1fea5e507e2f6fa0a50fd13070730e14b2a58a3b99f200259\"",
+"https://github.com/cbusifabcap/daily_free_vpn/raw/refs/heads/main/Z.txt": "W/\"ce443c07f9e325bc5c8c78c0d0880905c17f6335fb747435bf880bb0802de91d\"",
 "https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt": "W/\"8ce74d020f5d0b35a979b28b87bec23379f6c75b14dfeb56ab1629dbc41632ce\"",
 "https://github.com/MhdiTaheri/V2rayCollector_Py/raw/refs/heads/main/sub/Mix/mix.txt": "W/\"d38435c1bec1b913b6dc1bd803437e2eb072bd87d7d9114b4e43bca6dcc7a1bb\"",
 "https://raw.githubusercontent.com/FLAT447/v2ray-lists/refs/heads/main/BLACK_FULL.txt": "W/\"ada1b3b1b0f31d48eb493f2d28ad8a72313b8cc6b129bd22843a4ce89b35eebc\"",
@@ -28,5 +28,5 @@
 "https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt": "W/\"f342ee5a1f08363d37fed39c1a83153e8a5e0f895a8c58c7cde5d9e324bba55f\"",
 "https://github.com/Argh94/Proxy-List/raw/refs/heads/main/All_Config.txt": "W/\"1307989d9a3e42cc9f642afe39e5f9081a94c05532c2b2bbf133b8de914e238a\"",
 "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt": "W/\"1b949a323792c79af8b5ef6b1cef58544149117f4040c362fabd3ac030485bf9\"",
-"https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/protocols/vl.txt": "W/\"1bef40a9105d2e50af7c11e5cbcfa78902e6caf8af66187b2e8b85875f3a48b3\""
+"https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/protocols/vl.txt": "W/\"15b5463450a0e32389d030891a0be9db464b51ebce2e56cb40970c9f74081f87\""
 }
