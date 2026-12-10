@@ -1,5 +1,5 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.72:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?&security=reality&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&fp=firefox&sni=6d0d3ct.se5.h1clayd.shop&type=tcp&headerType=none&host=6d0d3ct.se5.h1clayd.shop&path=%2F#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%E6%97%A5%E6%9C%AC+%E4%B8%9C%E4%BA%ACAmazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
+vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?security=reality&type=tcp&packetEncoding=xudp&sni=6a64d6t.pl5.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=ade1cf236f098397&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&encryption=none#%E7%AB%8B%E9%99%B6%E5%AE%9B+V2CROSS.COM
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?fp=chrome&security=tls&sni=hk.catxstar.com&type=tcp#%E6%97%A5%E6%9C%AC+V2CROSS.COM
