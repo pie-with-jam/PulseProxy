@@ -1,0 +1,46 @@
+name: Pulse VPN HAPP Update
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: happ-subscription-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout experimental branch
+        uses: actions/checkout@v4
+        with:
+          ref: happ-experemental
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install -r source/requirements.txt
+
+      - name: Build HAPP subscription
+        run: |
+          python source/happ_export.py --output githubmirror/happ.txt
+
+      - name: Commit subscription
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add githubmirror/happ.txt
+          git diff --cached --quiet || git commit -m "Update HAPP subscription"
+          git push origin HEAD:happ-experemental
