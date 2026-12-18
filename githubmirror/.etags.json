@@ -6,7 +6,7 @@
 "https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt": "W/\"0cac6401c0a89fb94bcbef133ebbe42960d1cac61e0c6e60184266b60965a38d\"",
 "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt": "W/\"f19a7377cceaef5bce50b5372c2ded7020005c49d4967743822c5aff9982bed6\"",
 "https://raw.githubusercontent.com/miladtahanian/Config-Collector/refs/heads/main/mixed_iran.txt": "W/\"dada9e5e7d1a3c6f48085cca1c20bc3ea759b4d56f4fb566ec276064bd0fb541\"",
-"https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt": "W/\"ad1b60e9301124f3bf8db87dfd81b99be99ded96f2539f2db240863c7ce04197\"",
+"https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt": "W/\"84b542e7cb892067b326cde426aa496692f2affa949bbf44bdefbaa470a111ed\"",
 "https://github.com/ShatakVPN/ConfigForge-V2Ray/raw/refs/heads/main/configs/vless.txt": "W/\"635468c4cff763116565546872e9d58b2dc71ae3c488515d4193581bfc043d1e\"",
 "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri": "W/\"1793f25ea3419d76e8e12a1730403ca15eb6bd34a23d73383430d105b3b4a54f\"",
 "https://github.com/Epodonios/v2ray-configs/raw/main/Splitted-By-Protocol/trojan.txt": "W/\"4ee838f0b9bc6860fbb2276d6804ea3c2b2ad98b90e91f1e51bf6766eb5054e5\"",
@@ -16,11 +16,11 @@
 "https://github.com/igareck/vpn-configs-for-russia/raw/refs/heads/main/BLACK_VLESS_RUS.txt": "W/\"66ae2f9d99aa4e5d6756a01f2107b5c59a8027f2351b16d2c08f9ec0df4d5591\"",
 "https://raw.githubusercontent.com/flaafix/AetrisVPN-black-list/refs/heads/main/configs.txt": "W/\"39010b96fedc17ecbb48accbe94fed3b7a8ac54b8f40ca19448d2e5ec6ca9791\"",
 "https://raw.githubusercontent.com/slxkware/Vless-list/refs/heads/main/Black%20Vless.txt": "W/\"b4bae9f4df902c3a15a5175da91ee4a3ba98b05c90a40b8e5d017af4b281fc1c\"",
-"https://github.com/cbusifabcap/daily_free_vpn/raw/refs/heads/main/Z.txt": "W/\"f30710b54d8d0df2c79618d9c2b3a798fb2a87fa61ed5abbe2a0fa02d7c2fe4c\"",
-"https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt": "W/\"aa7ec4c4a373cbe174d84ef53623064ee1c8afa9184e9cfd7e70c703fc46ac36\"",
+"https://github.com/cbusifabcap/daily_free_vpn/raw/refs/heads/main/Z.txt": "W/\"a55e9099514bc795550c68ffed45dddf33c0f5de5caa2ee8db5d87a3843e2fc7\"",
+"https://github.com/Mr-Meshky/vify/raw/refs/heads/main/configs/vless.txt": "W/\"905ef4090b74f340d4e97f146b4e0033c5abe481b2b833d1eb694bb2b6d274c9\"",
 "https://github.com/MhdiTaheri/V2rayCollector_Py/raw/refs/heads/main/sub/Mix/mix.txt": "W/\"3e7734103f98da0ae94c4fc9e56622fe8762f5b6c1ffe1380266698b358e96e5\"",
 "https://raw.githubusercontent.com/FLAT447/v2ray-lists/refs/heads/main/BLACK_FULL.txt": "W/\"0b704bed122fed1f399f2a58c5286e0d26c82dd9e7f73f1bd4c6ad4904a41b01\"",
-"https://github.com/MhdiTaheri/V2rayCollector/raw/refs/heads/main/sub/mix": "W/\"b311fe35a2cc893b6ac12a60ff4fff22e896eafd70cf50fce65efff8c575fbc8\"",
+"https://github.com/MhdiTaheri/V2rayCollector/raw/refs/heads/main/sub/mix": "W/\"8b48f9774c2d563fa5e334b74a031beb99382869adc160898292cacd73e3e546\"",
 "https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt": "W/\"4009ff1d93496fdbb501a062cca7b52b0945ac083227533b10086266c95caa8d\"",
 "https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/vless": "W/\"a4600c8dbcfbfcae0572a9913ed49950aeaacefedd3fdd27d90ff2465d0e7aed\"",
 "https://github.com/sakha1370/OpenRay/raw/refs/heads/main/output/all_valid_proxies.txt": "W/\"3095a7d1790feaf76ee1ecfe7090446905b20d90fbbbcec461acbc4a44faf70f\"",
@@ -28,5 +28,5 @@
 "https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt": "W/\"6dfc2d8f2a54974dcce172640324087e44520c1c84d87c87fffef21e7f25168d\"",
 "https://github.com/Argh94/Proxy-List/raw/refs/heads/main/All_Config.txt": "W/\"9680daeff15fcf28fa5406f0e4a45a2d15490caf81ed858315da2757a84d3868\"",
 "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt": "W/\"1b949a323792c79af8b5ef6b1cef58544149117f4040c362fabd3ac030485bf9\"",
-"https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/protocols/vl.txt": "W/\"126e47bb81d7e159a91480831a8d961cdeb0e107b30aa12f0cc1141e6f848283\""
+"https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/protocols/vl.txt": "W/\"87606309dbc85f70e23835fc79f6bc0099087c77a552061fc02e036f8f7e7c69\""
 }
