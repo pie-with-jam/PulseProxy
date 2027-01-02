@@ -1,5 +1,5 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.173.217.120:19999?udp=1#%E6%8D%B7%E5%85%8B+V2CROSS.COM
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.220:8443?encryption=none&security=tls&sni=ee3.relayhub.icu&fp=chrome&type=xhttp&path=%2Fconnect#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@91.196.163.185:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=firefox&type=ws&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws#%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@95.173.217.120:19999#%E6%8D%B7%E5%85%8B+V2CROSS.COM
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiQVhVQXhkTUR1Z3RnU0dwbTJKQXpE@213.109.147.121:21853#%E8%8D%B7%E5%85%B0+V2CROSS.COM
+vless://e619af60-043e-4636-878e-0add35e36791@179.254.174.154:9471?encryption=none&security=reality&sni=dzen.ru&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&spx=%2F&type=xhttp&path=%2Fapi%2Fv3%2Flv&mode=auto#%E5%B7%B4%E8%A5%BF+V2CROSS.COM
+vless://3835ddf1-0858-47f9-9bf4-38e6b9db5aa2@2.27.197.1:443?security=reality&type=tcp&packetEncoding=xudp&sni=1.1.1.1&fp=firefox&sid=db04ce8bdb8900f1&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI#%E8%8B%B1%E5%9B%BD+V2CROSS.COM
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.148.239.211:443?encryption=none&security=tls&sni=de10-ru.node.aleque-cdn.net&fp=firefox&alpn=h2%2Chttp%2F1.1&type=ws&host=de10-ru.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fde10#%E8%8B%B1%E5%9B%BD+V2CROSS.COM
+vless://a5073f2f-980e-4692-9228-2a9b9612641a@135.126.114.57:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&path=%2F5c38d3715a329fcb&mode=auto#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.189.26:19999#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
